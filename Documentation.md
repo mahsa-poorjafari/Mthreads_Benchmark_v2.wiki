@@ -17,3 +17,19 @@ As a first step, the driver wants to start the engine. Each thread will call one
 
 _**Sequence Diagram of the First Scenario**_
 ![Sequnce Diagram Scenario1](https://github.com/mahsa-poorjafari/Mthreads_Benchmark_v2/blob/master/UML_digrams/Seq_D_RW_Scenario1.png)
+
+### Second Scenario (Power the Windows)
+For each window, there is a function which runs by an individual thread. If the driver wants to Open/Close all windows at once, 4 thread will start 4 functions.
+* Driver side windows
+* Passenger Front window
+* Passenger BackRight window
+* Passenger BackLeft window
+![](https://github.com/mahsa-poorjafari/Mthreads_Benchmark_v2/blob/master/UML_digrams/Seq_D_Scenario2.jpg)
+### Thirds Scenario (Park the Car)
+The driver decides to park the car and let's say informs the system by clicking a button.
+Then the system will check three things:
+* _Speed_, Which will decrease the speed if it is needed.
+* _Obstacles_ will be checked by cameras.
+* _Doors_ to be locked.
+
+![](https://github.com/mahsa-poorjafari/Mthreads_Benchmark_v2/blob/master/UML_digrams/Seq_D_Scenario3.jpg)
